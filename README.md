@@ -16,7 +16,7 @@ My goal is to build intelligent applications that solve real-world problems usin
 
 * Python
 * SQL (MySQL)
-* Java (Basics)
+
 
 ### Data Science
 
